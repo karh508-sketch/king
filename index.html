@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Король Андрей | Официальный сайт Директора</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Montserrat', sans-serif; }
+        .hero-gradient {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+        }
+        .gold-text {
+            background: linear-gradient(to right, #bf953f, #fcf6ba, #b38728, #fbf5b7, #aa771c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-white leading-relaxed">
+
+    <header class="p-6 flex justify-between items-center border-b border-gray-800">
+        <div class="text-2xl font-black uppercase tracking-tighter gold-text">King Andrey 67</div>
+        <nav class="space-x-6 hidden md:block">
+            <a href="#about" class="hover:text-yellow-500 transition">О Директоре</a>
+            <a href="#achievements" class="hover:text-yellow-500 transition">Успехи</a>
+            <a href="#contact" class="hover:text-yellow-500 transition">Связь</a>
+        </nav>
+    </header>
+
+    <section class="hero-gradient py-20 px-10 flex flex-col md:flex-row items-center justify-center gap-12">
+        <div class="relative">
+            <div class="w-64 h-64 md:w-80 md:h-80 rounded-full border-4 border-yellow-500 overflow-hidden shadow-2xl shadow-blue-500/20">
+                <img src="king.png" alt="Король Андрей" class="w-full h-full object-cover">
+            </div>
+            <div class="absolute -bottom-4 -right-4 bg-yellow-500 text-black px-4 py-2 font-bold rounded-lg rotate-3">
+                STATUS: KING
+            </div>
+        </div>
+
+        <div class="max-w-xl text-center md:text-left">
+            <h1 class="text-5xl md:text-7xl font-black mb-4 uppercase">Андрей <br><span class="gold-text italic">Директор</span></h1>
+            <p class="text-gray-400 text-lg mb-8">Лидер, стратег и официальный Король 67-го уровня. Человек, который превращает идеи в победы.</p>
+            <a href="#achievements" class="bg-yellow-600 hover:bg-yellow-500 text-white font-bold py-3 px-8 rounded-full transition-all transform hover:scale-105">
+                Смотреть успехи
+            </a>
+        </div>
+    </section>
+
+    <section id="achievements" class="py-20 bg-gray-800">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16 uppercase tracking-widest gold-text">Главные достижения</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-900 p-8 rounded-2xl border border-gray-700 hover:border-yellow-500 transition group">
+                    <div class="text-4xl mb-4 group-hover:scale-110 transition duration-300">👑</div>
+                    <h3 class="text-xl font-bold mb-2 uppercase">Уровень 67</h3>
+                    <p class="text-gray-500">Достижение высшего ранга управления и признание среди элиты.</p>
+                </div>
+
+                <div class="bg-gray-900 p-8 rounded-2xl border border-gray-700 hover:border-yellow-500 transition group">
+                    <div class="text-4xl mb-4 group-hover:scale-110 transition duration-300">📊</div>
+                    <h3 class="text-xl font-bold mb-2 uppercase">Эффективность 100%</h3>
+                    <p class="text-gray-500">Каждый проект под руководством Андрея становится успешным.</p>
+                </div>
+
+                <div class="bg-gray-900 p-8 rounded-2xl border border-gray-700 hover:border-yellow-500 transition group">
+                    <div class="text-4xl mb-4 group-hover:scale-110 transition duration-300">⚡</div>
+                    <h3 class="text-xl font-bold mb-2 uppercase">Быстрый рост</h3>
+                    <p class="text-gray-500">От новичка до Директора за рекордно короткие сроки.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="py-10 text-center border-t border-gray-800 text-gray-500">
+        <p>© 2026 Королевство Андрея. Все права защищены.</p>
+        <p class="mt-2 italic">Сделано специально для лучшего Директора.</p>
+    </footer>
+
+</body>
+</html>
